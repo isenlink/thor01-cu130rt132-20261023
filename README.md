@@ -174,3 +174,9 @@ python3 scripts/quality_gate.py --host 192.168.1.101 \
 - 没有 100K/200K 长上下文严格 A/B。
 - 没有做长时间稳定性、并发压力或多用户 soak；质量门禁是短测。
 - 发布包不包含模型权重、NVIDIA runtime 库、任何 token 或密码。
+
+## 8. 许可
+
+- 本仓文档与脚本：**MIT License**（见根目录 [LICENSE](LICENSE)）。
+- 本仓包含的 llama.cpp 源码/二进制沿用其上游 MIT 许可（ggml authors）；
+  NVIDIA 专有 runtime 库与模型权重不在本仓发布范围（获取渠道与约束见 `DEPLOY.md`）。
